@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OKAI – Contact & About</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="mainjs.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="logo">OKAI</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="section">
+      <h1>Contact & Updates</h1>
+      <p>
+        Want to learn more about the OKAI concept or share feedback?  
+        Send us a message and we’ll be happy to connect!
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="cards-grid">
+
+        <!-- FORM -->
+        <article class="card">
+          <h2>Contact Form</h2>
+
+          <form id="contact-form" novalidate>
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" required>
+            <p class="error-message" data-for="name"></p>
+
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required>
+            <p class="error-message" data-for="email"></p>
+
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <p class="error-message" data-for="message"></p>
+
+            <button type="submit" class="primary-btn">Send message</button>
+            <p id="form-success" class="success-message hidden">
+              Thank you! Your message has been submitted.
+            </p>
+          </form>
+        </article>
+
+        <!-- ABOUT OKAI -->
+        <article class="card">
+          <h2>About OKAI</h2>
+          <p>
+            OKAI was created as part of the Interactive Media Management program to explore 
+            how AI-assisted communication can support client onboarding and improve their 
+            first contact with Innovate By Day.
+          </p>
+
+          <h3>Mission</h3>
+          <p>
+            Make first contact with a marketing agency feel human, clear, and efficient.
+          </p>
+
+          <h3>Vision</h3>
+          <p>
+            A future where AI empowers creative teams—not replacing them—by gathering context, 
+            organizing information, and improving client readiness before the first meeting.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 OKAI – Storyworks concept for the Interactive Media Management program.</p>
+  </footer>
+
+</body>
+</html>
